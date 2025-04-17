@@ -1,6 +1,6 @@
 {
   "name": "ffmpeg-kit-react-native",
-  "version": "6.0.2",
+  "version": "6.0.2-1",
   "description": "FFmpeg Kit for React Native",
   "main": "src/index",
   "types": "src/index.d.ts",
@@ -18,13 +18,13 @@
     "ffmpeg-kit",
     "ios"
   ],
-  "repository": "https://github.com/arthenica/ffmpeg-kit",
-  "author": "ARTHENICA <open-source@arthenica.com> (https://www.arthenica.com)",
+  "repository": "https://github.com/oneclick-llc/ffmpeg-kit-react-native",
+  "author": "Oneclick LLC <app@oneclick.life> (https://oneclick.life)",
   "license": "LGPL-3.0",
   "bugs": {
-    "url": "https://github.com/arthenica/ffmpeg-kit/issues"
+    "url": "https://github.com/oneclick-llc/ffmpeg-kit-react-native/issues"
   },
-  "homepage": "https://github.com/arthenica/ffmpeg-kit",
+  "homepage": "https://github.com/oneclick-llc/ffmpeg-kit-react-native",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
@@ -61,7 +61,7 @@
   "release-it": {
     "git": {
       "commitMessage": "chore: release ${version}",
-      "tagName": "v${version}"
+      "tagName": "${version}"
     },
     "npm": {
       "publish": true
@@ -95,7 +95,8 @@
     }
   },
   "eslintIgnore": [
-    "node_modules/"
+    "node_modules/",
+    "ffmpeg-kit"
   ],
   "prettier": {
     "quoteProps": "consistent",

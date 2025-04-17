@@ -14,14 +14,15 @@ Pod::Spec.new do |s|
   s.requires_arc      = true
   s.static_framework  = true
 
-  s.source       = { :git => "https://github.com/oneclick-llc/ffmpeg-kit.git", :tag => "#{s.version}" }
+  s.source       = { :git => "git@github.com:oneclick-llc/ffmpeg-kit-react-native.git", :tag => "#{s.version}" }
   
 
   ### altered by @oneclick-llc
   s.dependency "React-Core"
 
   s.source_files      = '**/FFmpegKitReactNativeModule.m',
-                        '**/FFmpegKitReactNativeModule.h'
+                        '**/FFmpegKitReactNativeModule.h',
+                        '!ffmpeg-kit/**/*'
 
   s.dependency 'oneclick-ffmpeg-bin'
 
