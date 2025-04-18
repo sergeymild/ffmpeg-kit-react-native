@@ -28,7 +28,7 @@
 
 ### 2. Installation
 
-## Forked
+## Forked instruction by OneClick
 
 # Step One
 
@@ -43,6 +43,13 @@ In your `ios/Podfile` you must specify SSH ways to `private ios binaries pod rep
 ```
 pod 'oneclick-ffmpeg-bin', :git => 'ssh://git@github.com/oneclick-llc/oneclick-ffmpeg-bin.git', :tag => '6.0.2'
 pod 'ffmpeg-kit-react-native', :git => 'ssh://git@github.com/oneclick-llc/ffmpeg-kit-react-native.git', :tag => '6.0.2-2'
+```
+
+# Step Three
+
+Make sure your dependencies does not use original ffmpeg-kit-react-native. In your package.json use at least these versions:
+```
+"react-native-video-trim": "oneclick-llc/rn-video-trimmer#101.1.10",
 ```
 
 ## Original (not working)
