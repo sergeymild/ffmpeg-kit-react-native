@@ -33,7 +33,8 @@ android {
   compileSdkVersion 33
 
   defaultConfig {
-    minSdkVersion safeExtGet('ffmpegKitPackage', 'https').contains("-lts") ? 16 : 24
+//     minSdkVersion safeExtGet('ffmpegKitPackage', 'https').contains("-lts") ? 16 : 24
+    minSdkVersion 24
     targetSdkVersion 33
     versionCode 602
     versionName "6.0.2"
@@ -125,7 +126,8 @@ repositories {
 
 dependencies {
   api 'com.facebook.react:react-native:+'
-  // implementation 'com.arthenica:ffmpeg-kit-' + safePackageName(safeExtGet('ffmpegKitPackage', 'https')) + ':' + safePackageVersion(safeExtGet('ffmpegKitPackage', 'https'))
-  implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs')
-
+//   implementation 'com.arthenica:ffmpeg-kit-' + safePackageName(safeExtGet('ffmpegKitPackage', 'https')) + ':' + safePackageVersion(safeExtGet('ffmpegKitPackage', 'https'))
+//   implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs')
+  println("ffmpeg dependencies is: com.arthenica:ffmpeg-kit-full-gpl:${safePackageVersion(safeExtGet('ffmpegKitPackage', 'https')}")
+  implementation "com.arthenica:ffmpeg-kit-full-gpl:${safePackageVersion(safeExtGet('ffmpegKitPackage', 'https')}"
 }
