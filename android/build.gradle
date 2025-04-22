@@ -128,6 +128,6 @@ dependencies {
   api 'com.facebook.react:react-native:+'
 //   implementation 'com.arthenica:ffmpeg-kit-' + safePackageName(safeExtGet('ffmpegKitPackage', 'https')) + ':' + safePackageVersion(safeExtGet('ffmpegKitPackage', 'https'))
 //   implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs')
-  println("ffmpeg dependencies is: com.arthenica:ffmpeg-kit-full-gpl:${safePackageVersion(safeExtGet('ffmpegKitPackage', 'https')}")
-  implementation "com.arthenica:ffmpeg-kit-full-gpl:${safePackageVersion(safeExtGet('ffmpegKitPackage', 'https')}"
+  println("ffmpeg dependencies is: com.arthenica:ffmpeg-kit-full-gpl:${safePackageVersion(safeExtGet('ffmpegKitPackage', 'https'))}")
+  implementation "com.arthenica:ffmpeg-kit-full-gpl:${safePackageVersion(safeExtGet('ffmpegKitPackage', 'https'))}"
 }
