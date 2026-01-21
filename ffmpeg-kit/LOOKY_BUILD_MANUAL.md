@@ -202,7 +202,7 @@ After a successful build, the compiled library is available in:
 ffmpeg-kit/prebuilt/
 ```
 
-The latest build result is also copied to the **artifacts** subfolder for easy access.
+The latest build should be copied to `ffmpeg-kit-react-native/android/libs/com/arthenica/ffmpeg-kit-full-gpl/6.0-2/ffmpeg-kit-full-gpl-6.0-2.aar` for it to be used in target app.
 
 ---
 
