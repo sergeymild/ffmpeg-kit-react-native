@@ -41,8 +41,8 @@ where `6.0.2-2` is your desired revision (must have such tag in this repo)
 
 In your `ios/Podfile` you must specify SSH ways to `private ios binaries pod repository` and `kit repository with specific tag`
 ```
-pod 'oneclick-ffmpeg-bin', :git => 'ssh://git@github.com/oneclick-llc/oneclick-ffmpeg-bin.git', :tag => '6.0.2'
-pod 'ffmpeg-kit-react-native', :git => 'ssh://git@github.com/oneclick-llc/ffmpeg-kit-react-native.git', :tag => '6.0.2-2'
+pod 'oneclick-ffmpeg-bin', :git => 'ssh://git@github.com/sergeymild/oneclick-ffmpeg-bin-public.git', :tag => '6.0.2'
+pod 'ffmpeg-kit-react-native', :git => 'ssh://git@github.com/sergeymild/ffmpeg-kit-react-native.git', :tag => '6.0.2-2'
 ```
 
 # Step Three

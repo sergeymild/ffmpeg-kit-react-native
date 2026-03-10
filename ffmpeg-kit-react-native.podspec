@@ -14,7 +14,7 @@ Pod::Spec.new do |s|
   s.requires_arc      = true
   s.static_framework  = true
 
-  s.source       = { :git => "git@github.com:oneclick-llc/ffmpeg-kit-react-native.git", :tag => "#{s.version}" }
+  s.source       = { :git => "git@github.com:sergeymild/ffmpeg-kit-react-native.git", :tag => "#{s.version}" }
   
 
   ### altered by @oneclick-llc
